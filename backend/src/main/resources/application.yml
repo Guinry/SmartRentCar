@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: smart-rent-car
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+
+server:
+  port: ${SERVER_PORT:8081}
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+
+jwt:
+  secret: ${JWT_SECRET:smart-rent-car-demo-secret-change-me-2026-minimum-32-bytes}
+  expiration-minutes: ${JWT_EXPIRATION_MINUTES:720}
+
+ai:
+  base-url: ${AI_BASE_URL:https://api.openai.com/v1}
+  api-key: ${AI_API_KEY:}
+  model: ${AI_MODEL:gpt-4o-mini}

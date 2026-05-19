@@ -1,0 +1,17 @@
+.idea/
+.vscode/
+*.iml
+
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+tmp/
+output/
+docs/~$*.docx
+docs/*-原稿备份.docx
+docs/示例.docx
+
+.env
+*.log
+*.tmp
